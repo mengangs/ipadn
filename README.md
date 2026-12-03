@@ -390,7 +390,7 @@ iPadn **免费、开源、没有广告**。<br>
 
 - **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步 `v2.3.6+` 新版本代码或公开安装包。
 - **v2.3.6+ 获取新版与源码**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 赞助后通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号进入私密群获取官方编译版未签名 IPA 及同版本主仓库源码归档；海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 提交凭证核验发货。
-- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（仅发布版本更新公告；频道评论区仅面向私密群成员开放）。
+- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（纯公告频道，仅发布版本更新公告；安装包下载与交流讨论均在封闭私密群内进行）。
 - **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
 ## 致谢

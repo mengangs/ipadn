@@ -390,7 +390,7 @@ Your support keeps the updates coming.
 
 - **Public Repo Archive (`v2.3.5`)**: This public GitHub repository (including Releases and `altstore-source.json`) stays preserved at **`v2.3.5`** and will not receive `v2.3.6+` code commits or public IPA builds.
 - **Getting `v2.3.6+` Builds & Source**: Sponsor on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to join the private release & discussion group; overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot for manual review and DM delivery.
-- **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (release announcements only; channel comments are restricted to private group members).
+- **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (announcement-only channel; builds and discussions take place inside the closed private group).
 - **GitHub Issues Read-Only Archive**: Historical issues (#1–#106) stay preserved as a read-only archive; to build the archived `v2.3.5` release from source, see [BUILDING.md](iPadn-iOS/BUILDING.md).
 
 ## Acknowledgements
