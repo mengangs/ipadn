@@ -384,6 +384,12 @@ iPadn **免费、开源、没有广告**。<br>
 
 <sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>海外用户按官方频道说明转账对应金额后，将交易哈希（TxID）或转账截图私聊发送给 <a href="https://t.me/ipadn_bot">@ipadn_bot</a>，核对后会直接通过 Bot 发送新版安装包与同版本主仓库源码归档。</sub>
 
+### 感谢赞助者
+
+<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" alt="iPadn 赞助者"></a>
+
+<sub>每 6 小时自动同步，仅展示公开头像与昵称，不展示任何金额、档位或赞助记录；如不希望展示（或海外 USDT 赞助后希望加入鸣谢），可私聊 <a href="https://t.me/ipadn_bot">@ipadn_bot</a> 联系处理。</sub>
+
 </div>
 
 ## 后续版本与官方渠道说明

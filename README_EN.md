@@ -384,6 +384,12 @@ Your support keeps the updates coming.
 
 <sub>Before sending USDT, check that the network is BEP20 and the address matches exactly; funds sent on another network or in another token may be lost.<br>After transferring the amount listed in our official channel, DM your TxID or transfer screenshot to <a href="https://t.me/ipadn_bot">@ipadn_bot</a> for manual verification and direct DM delivery of the latest unsigned IPAs &amp; matching main-repository source archive.</sub>
 
+### Sponsors
+
+<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" alt="iPadn Sponsors"></a>
+
+<sub>Automatically refreshed every 6 hours — avatars &amp; nicknames only (no amounts, tiers, or payment history). To opt out, or to be listed after overseas USDT support, DM <a href="https://t.me/ipadn_bot">@ipadn_bot</a>.</sub>
+
 </div>
 
 ## Updates & Official Channels
