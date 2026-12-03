@@ -7,7 +7,7 @@
 **在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App。**
 支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。
 
-✨ **v2.3.5 修复 iOS 16/27 闪退与 iPadOS 导航 · TestFlight 支持 Apple TV 多平台与校验修复 · 自定义 177 商店地区 · FairPlay/登录/批量导入修复** · 📢 **反馈与新版优先前往 [官方 Telegram 频道](https://t.me/ipadn_official)**
+✨ **本公开仓库归档留存于 v2.3.5 · v2.3.6 起新版本请通过 [爱发电](https://afdian.com/a/mengangs) 与 [`@ipadn_bot`](https://t.me/ipadn_bot) 获取 · 公告见 [官方 Telegram 频道](https://t.me/ipadn_official)**
 
 [![最新版本](https://img.shields.io/github/v/release/mengangs/ipadn?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&logo=github&logoColor=white&labelColor=2E3136&color=3A6EA5)](https://github.com/mengangs/ipadn/releases/latest)
 [![Telegram 频道](https://img.shields.io/badge/Telegram-%40ipadn__official-2C82A9?logo=telegram&logoColor=white&labelColor=2E3136)](https://t.me/ipadn_official)
@@ -27,7 +27,12 @@
 </div>
 
 > [!IMPORTANT]
-> **加入官方频道 & Issues 归档说明**：为了将有限的维护精力集中在核心开发与更及时的交互支持上，**新版本（标准版、精简版及源码包）现优先发布在 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)**（GitHub 同步略慢一步）。同时 **GitHub Issues 已停止受理新提问**（历史 Issues 保留只读归档以供检索），所有使用交流、TestFlight 排障与 BUG 反馈请直接前往频道**对应版本贴文评论区**提交。
+> **后续版本更新与分发方式说明（v2.3.6 起）**：
+> - 本公开 GitHub 仓库（`mengangs/ipadn`）将**保留不删库，代码与公开 Release / AltStore 源均永久停留在 `v2.3.5` 归档留存**，后续不再向本公开库推送新版本代码或公开免费成品安装包。
+> - 自 **`v2.3.6`** 起，项目继续遵循 **GPL-2.0-or-later** 开源协议并持续在本地迭代。为减少未经授权的倒卖并维持长期维护，**官方编译版未签名 IPA（标准版 / 精简版）及同版本主仓库源码归档**统一通过以下方式获取：
+>   - **爱发电赞助**：前往 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 赞助后，复制订单号私聊 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可获取专属邀请链接进入私密发布/讨论群下载新版安装包与源码归档；
+>   - **海外 USDT（BEP20）赞助**：按官方频道说明转账至下方 BEP20 地址后，将交易哈希（TxID）或转账截图私聊发送给 [**`@ipadn_bot`**](https://t.me/ipadn_bot)，人工核对后会直接通过 Bot 私聊发送新版安装包与同版本主仓库源码归档；
+>   - **版本更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（本频道仅发布更新公告，不上传安装包文件；GitHub Issues 保持只读历史归档）。
 
 <p align="center">
   <img src="docs/images/zh/01-search.jpg" width="24%" alt="搜索应用">
@@ -377,16 +382,16 @@ iPadn **免费、开源、没有广告**。<br>
 | :---: | :---: |
 | [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>可按月赞助，也可一次性支持</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT 收款二维码"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
 
-<sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>在 iPadn「账号 › 设置 › 支持 iPadn」中也可以扫码或复制地址。<br>点个 Star、加入官方 Telegram 频道或帮忙改进翻译，同样是很大的支持。</sub>
+<sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>海外用户按官方频道说明转账对应金额后，将交易哈希（TxID）或转账截图私聊发送给 <a href="https://t.me/ipadn_bot">@ipadn_bot</a>，核对后会直接通过 Bot 发送新版安装包与同版本主仓库源码归档。</sub>
 
 </div>
 
-## 官方频道与反馈说明
+## 后续版本与官方渠道说明
 
-- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)
-- **开源与发布节奏**：iPadn 继续保持**免费开源**，GitHub 仍会同步更新与发布源码；新版本安装包与源码归档会优先发布在官方 Telegram 频道（GitHub 同步略慢一步）。
-- **为什么关闭 GitHub Issues（仅保留历史归档）**：由于作者个人维护精力有限，分散在 GitHub Issues 与社区之间回复容易遗漏，也较难实时核对网络/配对/账号上下文。因此 **GitHub Issues 已停止受理新提交，原有历史 Issues（#1–#106）完整保留为只读归档以便检索参考**；所有新版本交流、TestFlight 问题排查与 BUG 反馈请前往官方 Telegram 频道**对应版本贴文评论区**提交（反馈时建议附上设备型号、系统版本、复现步骤，以及「账号 › 设置 › 备份与维护 › 导出诊断信息」生成的文件——内含严格脱敏处理，不含密码与凭据）。
-- **参与翻译与自编译**：界面文字位于 [`Localizable.xcstrings`](iPadn-iOS/iPadn/Resources/Localizable.xcstrings)，欢迎提交 Pull Request 改进翻译；自行编译步骤见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
+- **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步 `v2.3.6+` 新版本代码或公开安装包。
+- **v2.3.6+ 获取新版与源码**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 赞助后通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号进入私密群获取官方编译版未签名 IPA 及同版本主仓库源码归档；海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 提交凭证核验发货。
+- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（仅发布版本更新公告；频道评论区仅面向私密群成员开放）。
+- **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
 ## 致谢
 
