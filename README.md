@@ -386,9 +386,7 @@ iPadn **免费、开源、没有广告**。<br>
 
 ### 感谢赞助者
 
-<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" alt="iPadn 赞助者"></a>
-
-<sub>每 6 小时自动同步，仅展示公开头像与昵称，不展示任何金额、档位或赞助记录；如不希望展示（或海外 USDT 赞助后希望加入鸣谢），可私聊 <a href="https://t.me/ipadn_bot">@ipadn_bot</a> 联系处理。</sub>
+<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" width="820" alt="iPadn 赞助者"></a>
 
 </div>
 

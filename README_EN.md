@@ -386,9 +386,7 @@ Your support keeps the updates coming.
 
 ### Sponsors
 
-<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" alt="iPadn Sponsors"></a>
-
-<sub>Automatically refreshed every 6 hours — avatars &amp; nicknames only (no amounts, tiers, or payment history). To opt out, or to be listed after overseas USDT support, DM <a href="https://t.me/ipadn_bot">@ipadn_bot</a>.</sub>
+<a href="https://afdian.com/a/mengangs"><img src="https://raw.githubusercontent.com/mengangs/ipadn/updates/sponsors.svg" width="820" alt="iPadn Sponsors"></a>
 
 </div>
 
