@@ -30,7 +30,7 @@ Works with iPhone, iPad, Apple TV and Mac apps, including older versions and app
 > **Update & Distribution Notice (Starting v2.3.6)**:
 > - This public GitHub repository (`mengangs/ipadn`) **remains available as an archive at `v2.3.5`** (including Releases and `altstore-source.json`). No new code commits or public free IPA builds will be pushed here for `v2.3.6+`.
 > - Starting with **`v2.3.6`**, iPadn continues active maintenance under **GPL-2.0-or-later**. To curb unauthorized reselling and sustain development, **official unsigned IPAs (Standard & Lite) together with the matching main-repository source archive** are distributed via:
->   - **Afdian**: Sponsor on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) to automatically verify and receive an exclusive invite link to the sponsor group;
+>   - **Afdian (One-Time Sponsorship)**: Make a one-time sponsorship on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) (not a monthly subscription — Afdian's platform UI only allows displaying "/month"), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) to automatically verify and receive an exclusive invite link to the sponsor group;
 >   - **Overseas USDT (BEP20)**: After transferring the amount noted in our official channel to the BEP20 address below, DM your TxID or transfer screenshot to [**`@ipadn_bot`**](https://t.me/ipadn_bot) for manual review and direct DM delivery of the latest IPAs and matching source archive;
 >   - **Release Announcements**: Follow our [Official Telegram Channel (`@ipadn_official`)](https://t.me/ipadn_official) (announcements only, no public IPA attachments; GitHub Issues remain read-only archive).
 
@@ -380,7 +380,7 @@ Your support keeps the updates coming.
 
 | Afdian (Alipay, WeChat Pay) | USDT (BNB Smart Chain / BEP20) |
 | :---: | :---: |
-| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>Monthly or one-time</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT QR code"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
+| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>One-time sponsorship (not monthly; platform UI shows "/month")</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT QR code"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
 
 <sub>Before sending USDT, check that the network is BEP20 and the address matches exactly; funds sent on another network or in another token may be lost.<br>After transferring the amount listed in our official channel, DM your TxID or transfer screenshot to <a href="https://t.me/ipadn_bot">@ipadn_bot</a> for manual verification and direct DM delivery of the latest unsigned IPAs &amp; matching main-repository source archive.</sub>
 
@@ -393,7 +393,7 @@ Your support keeps the updates coming.
 ## Updates & Official Channels
 
 - **Public Repo Archive (`v2.3.5`)**: This public GitHub repository (including Releases and `altstore-source.json`) stays preserved at **`v2.3.5`** and will not receive `v2.3.6+` code commits or public IPA builds.
-- **Getting `v2.3.6+` Builds & Source**: Sponsor on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to join the sponsor group; overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot for manual review and DM delivery.
+- **Getting `v2.3.6+` Builds & Source**: Make a one-time sponsorship on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) (not a monthly subscription — platform UI only displays "/month") and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to join the sponsor group; overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot for manual review and DM delivery.
 - **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (announcement-only channel; builds and discussions take place inside the sponsor group).
 - **GitHub Issues Read-Only Archive**: Historical issues (#1–#106) stay preserved as a read-only archive; to build the archived `v2.3.5` release from source, see [BUILDING.md](iPadn-iOS/BUILDING.md).
 
