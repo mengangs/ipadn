@@ -30,7 +30,7 @@ Works with iPhone, iPad, Apple TV and Mac apps, including older versions and app
 > **Update & Distribution Notice (Starting v2.3.6)**:
 > - This public GitHub repository (`mengangs/ipadn`) **remains available as an archive at `v2.3.5`** (including Releases and `altstore-source.json`). No new code commits or public free IPA builds will be pushed here for `v2.3.6+`.
 > - Starting with **`v2.3.6`**, iPadn continues active maintenance under **GPL-2.0-or-later**. To curb unauthorized reselling and sustain development, **official unsigned IPAs (Standard & Lite) together with the matching main-repository source archive** are distributed via:
->   - **Afdian**: Sponsor on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) to automatically verify and receive an exclusive invite link to the private release & discussion group;
+>   - **Afdian**: Sponsor on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) to automatically verify and receive an exclusive invite link to the sponsor group;
 >   - **Overseas USDT (BEP20)**: After transferring the amount noted in our official channel to the BEP20 address below, DM your TxID or transfer screenshot to [**`@ipadn_bot`**](https://t.me/ipadn_bot) for manual review and direct DM delivery of the latest IPAs and matching source archive;
 >   - **Release Announcements**: Follow our [Official Telegram Channel (`@ipadn_official`)](https://t.me/ipadn_official) (announcements only, no public IPA attachments; GitHub Issues remain read-only archive).
 
@@ -393,8 +393,8 @@ Your support keeps the updates coming.
 ## Updates & Official Channels
 
 - **Public Repo Archive (`v2.3.5`)**: This public GitHub repository (including Releases and `altstore-source.json`) stays preserved at **`v2.3.5`** and will not receive `v2.3.6+` code commits or public IPA builds.
-- **Getting `v2.3.6+` Builds & Source**: Sponsor on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to join the private release & discussion group; overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot for manual review and DM delivery.
-- **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (announcement-only channel; builds and discussions take place inside the closed private group).
+- **Getting `v2.3.6+` Builds & Source**: Sponsor on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to join the sponsor group; overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot for manual review and DM delivery.
+- **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (announcement-only channel; builds and discussions take place inside the sponsor group).
 - **GitHub Issues Read-Only Archive**: Historical issues (#1–#106) stay preserved as a read-only archive; to build the archived `v2.3.5` release from source, see [BUILDING.md](iPadn-iOS/BUILDING.md).
 
 ## Acknowledgements

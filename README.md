@@ -30,7 +30,7 @@
 > **后续版本更新与分发方式说明（v2.3.6 起）**：
 > - 本公开 GitHub 仓库（`mengangs/ipadn`）将**保留不删库，代码与公开 Release / AltStore 源均永久停留在 `v2.3.5` 归档留存**，后续不再向本公开库推送新版本代码或公开免费成品安装包。
 > - 自 **`v2.3.6`** 起，项目继续遵循 **GPL-2.0-or-later** 开源协议并持续在本地迭代。为减少未经授权的倒卖并维持长期维护，**官方编译版未签名 IPA（标准版 / 精简版）及同版本主仓库源码归档**统一通过以下方式获取：
->   - **爱发电赞助**：前往 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 赞助后，复制订单号私聊 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可获取专属邀请链接进入私密发布/讨论群下载新版安装包与源码归档；
+>   - **爱发电赞助**：前往 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 赞助后，复制订单号私聊 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可获取专属邀请链接进入赞助群下载新版安装包与源码归档；
 >   - **海外 USDT（BEP20）赞助**：按官方频道说明转账至下方 BEP20 地址后，将交易哈希（TxID）或转账截图私聊发送给 [**`@ipadn_bot`**](https://t.me/ipadn_bot)，人工核对后会直接通过 Bot 私聊发送新版安装包与同版本主仓库源码归档；
 >   - **版本更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（本频道仅发布更新公告，不上传安装包文件；GitHub Issues 保持只读历史归档）。
 
@@ -393,8 +393,8 @@ iPadn **免费、开源、没有广告**。<br>
 ## 后续版本与官方渠道说明
 
 - **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步 `v2.3.6+` 新版本代码或公开安装包。
-- **v2.3.6+ 获取新版与源码**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 赞助后通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号进入私密群获取官方编译版未签名 IPA 及同版本主仓库源码归档；海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 提交凭证核验发货。
-- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（纯公告频道，仅发布版本更新公告；安装包下载与交流讨论均在封闭私密群内进行）。
+- **v2.3.6+ 获取新版与源码**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 赞助后通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号进入赞助群获取官方编译版未签名 IPA 及同版本主仓库源码归档；海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 提交凭证核验发货。
+- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（纯公告频道，仅发布版本更新公告；安装包下载与交流讨论均在赞助群内进行）。
 - **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
 ## 致谢
