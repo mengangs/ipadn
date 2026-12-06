@@ -200,11 +200,11 @@ https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json
 | 代理工具 | 版本要求 | 开启方式 / 配置路径 |
 | --- | --- | --- |
 | **Shadowrocket（小火箭）** | 最新版 | `设置 › 其它 › 开启「包含路由 10.7.0.1/32」`（英文：`Settings › Other › Include Route 10.7.0.1/32`），重连即可 |
+| **Egern** | 新版 | `设置 › 虚拟接口 › 回流地址` 添加 `10.7.0.1` 保存并重连（YAML 对应 `vif_hairpin_addresses: [10.7.0.1]`） |
 | **Karing** | `1.2.4.862+` | `设置 › TUN › 回环地址（Loopback Address）` 填入 `10.7.0.1`，重连即可 |
 | **Loon** | `3.5.3 (Build 1007)+` | `配置 › 插件 › +` 导入 [`dev-loopback.lpx`](https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx)（或见下方自建插件），启用并重连 |
 | **Surge** | iOS `5.23.0+` | 开启增强模式（VIF），合并下方 `[General]` 与 `[IP Rewrite]` 配置（或新建 `.sgmodule` 模块）并重连 |
-| **Egern** | 新版 | 在 `工具 › 配置` 编辑 YAML 顶层加入 `vif_hairpin_addresses: [10.7.0.1]`，保存并重连 |
-| **Quantumult X（圈 X）** | 新版 | 在配置 `[general]` 下添加 `reflected_routes = 10.7.0.1/32`，保存并重连 |
+| **Quantumult X（圈 X）** | 新版 | `右下角风车图标 › 配置文件 › 编辑`，在 `[general]` 下添加 `reflected_routes = 10.7.0.1/32`，保存并重连 |
 | **Stash / Clash Mi** | mihomo 内核 | Stash `设置 › 覆写` / Clash Mi `核心设置 › 覆写` 加入 `tun.loopback-address: [10.7.0.1]`，启用并重连 |
 | **sing-box** | `1.12.0+` | 在现有 `tun` 入站中添加 `"loopback_address": ["10.7.0.1"]`（建议仅保留 IPv4），重载并重连 |
 

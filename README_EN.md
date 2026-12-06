@@ -200,11 +200,11 @@ Native install connects to iOS installation services through a local `10.7.0.1` 
 | Proxy App | Minimum Version | Setup / Path |
 | --- | --- | --- |
 | **Shadowrocket** | Latest | `Settings › Other › Include Route 10.7.0.1/32` (toggle ON) and reconnect |
+| **Egern** | Recent | `Settings › Virtual Interface (VIF) › Hairpin Addresses` → add `10.7.0.1` and reconnect (YAML: `vif_hairpin_addresses: [10.7.0.1]`) |
 | **Karing** | `1.2.4.862+` | `Settings › TUN › Loopback Address` → set to `10.7.0.1` and reconnect |
 | **Loon** | `3.5.3 (Build 1007)+` | Import plugin [`dev-loopback.lpx`](https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx) (or create the `.lpx` plugin below), enable, and reconnect |
 | **Surge** | iOS `5.23.0+` | Enable Enhanced Mode (VIF), add the `[General]` + `[IP Rewrite]` lines below (or create a `.sgmodule`), and reconnect |
-| **Egern** | Recent | Add `vif_hairpin_addresses: [10.7.0.1]` to top-level profile YAML (`Tools › Profile`) and reconnect |
-| **Quantumult X** | Recent | Add `reflected_routes = 10.7.0.1/32` under `[general]` in your profile and reconnect |
+| **Quantumult X** | Recent | `Profile › Edit` → add `reflected_routes = 10.7.0.1/32` under `[general]` and reconnect |
 | **Stash / Clash Mi** | mihomo core | Add `tun.loopback-address: [10.7.0.1]` via Override (`Settings › Overrides` / `Core Settings › Override`) and reconnect |
 | **sing-box** | `1.12.0+` | Add `"loopback_address": ["10.7.0.1"]` to your existing `tun` inbound (IPv4 address only) and reload |
 
