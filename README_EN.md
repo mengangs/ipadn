@@ -169,14 +169,14 @@ The source is updated automatically after every release and only lists packages 
 
 For a manual install, tap “Install” on the download card and follow the selected method. Web installation methods require confirmation in the system prompt; keep iPadn open until they finish.
 
-With “Install When Downloaded” enabled and Native install selected, completed downloads install sequentially without another confirmation. Pair beforehand and keep LocalDevVPN connected. Silent audio keeps the app running from downloading through installation; Lock Screen and Dynamic Island activities can show downloading, processing and installation states (standard package, with Live Activities enabled). iOS still controls background execution, so work cannot be guaranteed after the system terminates the app; reopening iPadn resumes pending work. Other methods still need iPadn in the foreground and their installation page and system prompts.
+With “Install When Downloaded” enabled and Native install selected, completed downloads install sequentially without another confirmation. Pair beforehand and keep your loopback tunnel connected (LocalDevVPN, or a daily proxy app with `10.7.0.1` loopback enabled). Silent audio keeps the app running from downloading through installation; Lock Screen and Dynamic Island activities can show downloading, processing and installation states (standard package, with Live Activities enabled). iOS still controls background execution, so work cannot be guaranteed after the system terminates the app; reopening iPadn resumes pending work. Other methods still need iPadn in the foreground and their installation page and system prompts.
 
 Choose the install method under Account › Settings › Installation settings:
 
 | Method | For | What you need |
 | --- | --- | --- |
 | **One-tap install** (recommended) | Everyone | Nothing to set up; a network connection while installing |
-| **Native install** | Getting App Store recognition and updates, or replacing an App Store copy | LocalDevVPN and a one-time pairing, see below |
+| **Native install** | Getting App Store recognition and updates, or replacing an App Store copy | One-time pairing + LocalDevVPN (or a proxy app with `10.7.0.1` loopback), see below |
 | **Local certificate** | When one-tap install shows no prompt (for example inside LiveContainer) | Create a certificate in Installation settings, install its profile, and enable trust under Settings › General › About › Certificate Trust Settings |
 | **Proxy service** | People already using Surge, Loon and similar tools | Your own manifest service address and proxy rules |
 
@@ -190,9 +190,75 @@ One-tap install, local certificate and proxy service use the system's web instal
 
 One-tap install, local certificate and proxy service all go through the system's web installation channel. Apps installed that way aren't shown as installed in the App Store and can't be updated there; desktop tools such as 3uTools list them as “shared”; and they can't replace an App Store copy of the same app. Native install uses the installation service desktop tools use instead, with the same result as installing from a computer: the App Store recognizes and updates the app, and an App Store copy is replaced in place with its data kept. Packages never leave your device.
 
-**1. Install LocalDevVPN**
+**1. Set up the on-device `10.7.0.1` loopback (pick one)**
 
-Get [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044) from the App Store. It only forwards connections inside your device and doesn't go through any outside server. Tap Connect in it before each native install.
+Native install connects to iOS installation services through a local `10.7.0.1` loopback. Pick the option that matches your setup:
+
+- **Option A (No proxy app):** Install the free [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044) from the App Store. It only routes connections inside your device and never uses an external server; tap Connect before each native install.
+- **Option B (Already using a proxy app — seamless without switching to LocalDevVPN):** Because iOS allows only one active VPN at a time, if your proxy app supports `10.7.0.1` loopback, enable it once and reconnect — you no longer need LocalDevVPN:
+
+| Proxy App | Minimum Version | Setup / Path |
+| --- | --- | --- |
+| **Shadowrocket** | Latest | `Settings › Other › Include Route 10.7.0.1/32` (toggle ON) and reconnect |
+| **Karing** | `1.2.4.862+` | `Settings › TUN › Loopback Address` → set to `10.7.0.1` and reconnect |
+| **Loon** | `3.5.3 (Build 1007)+` | Import plugin [`dev-loopback.lpx`](https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx) (or create the `.lpx` plugin below), enable, and reconnect |
+| **Surge** | iOS `5.23.0+` | Enable Enhanced Mode (VIF), add the `[General]` + `[IP Rewrite]` lines below (or create a `.sgmodule`), and reconnect |
+| **Egern** | Recent | Add `vif_hairpin_addresses: [10.7.0.1]` to top-level profile YAML (`Tools › Profile`) and reconnect |
+| **Quantumult X** | Recent | Add `reflected_routes = 10.7.0.1/32` under `[general]` in your profile and reconnect |
+| **Stash / Clash Mi** | mihomo core | Add `tun.loopback-address: [10.7.0.1]` via Override (`Settings › Overrides` / `Core Settings › Override`) and reconnect |
+| **sing-box** | `1.12.0+` | Add `"loopback_address": ["10.7.0.1"]` to your existing `tun` inbound (IPv4 address only) and reload |
+
+<details>
+<summary><b>Expand copyable snippets for Loon, Surge, Egern, Quantumult X, Stash / Clash Mi, and sing-box</b></summary>
+
+**Loon (`3.5.3 / Build 1007+`, must be enabled as a `.lpx` plugin):**
+```ini
+#!name=On-Device Dev Loopback
+#!loon_version=3.5.3(1007)
+
+[General]
+ipv6-vif = off
+include-tun = 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
+```
+
+**Surge (`iOS 5.23.0+` with Enhanced Mode / VIF enabled; `5.22.x` lacks `reflect`):**
+```ini
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
+```
+
+**Egern (top-level YAML; disable `ipv6` if IPv6 interferes):**
+```yaml
+vif_hairpin_addresses:
+  - 10.7.0.1
+```
+
+**Quantumult X (`[general]` section):**
+```ini
+[general]
+reflected_routes = 10.7.0.1/32
+```
+
+**Stash / Clash Mi (Override YAML):**
+```yaml
+tun:
+  loopback-address:
+    - 10.7.0.1
+```
+
+**sing-box (`1.12.0+`, merge into existing `type: "tun"` inbound):**
+```json
+"loopback_address": ["10.7.0.1"]
+```
+
+</details>
 
 **2. Pair (once)**
 
@@ -201,7 +267,7 @@ Get [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044) from the 
 
 **3. Check the connection**
 
-Connect in LocalDevVPN, return to iPadn and tap “Check Connection”. Once it says connected, you can install.
+Keep LocalDevVPN or your `10.7.0.1`-loopback-enabled proxy connected, return to iPadn and tap “Check Connection”. Once it says connected, you can install seamlessly.
 
 Pairing stops working after changing the passcode, restoring the device or untrusting the computer; pair again then. The pairing file is a connection credential for your device, so never share it.
 
@@ -286,8 +352,8 @@ You only need the computer once. After the pairing file is imported, it keeps wo
 <details>
 <summary><b>Native install says it can't reach the installation service?</b></summary>
 
-- Tap Connect in LocalDevVPN first, and keep Wi-Fi on.
-- LocalDevVPN can't run together with another proxy or VPN. Surge, Shadowrocket, Egern and similar tools would need `10.7.0.1/32` added to their routes to stand in for LocalDevVPN; this hasn't been tested.
+- Make sure LocalDevVPN is connected, **or** enable `10.7.0.1` loopback and reconnect in Shadowrocket, Karing, Loon, Surge, Egern, Quantumult X, Stash / Clash Mi, or sing-box as shown under [Native install](#native-install), with Wi-Fi enabled.
+- If a proxy app's loopback still fails to connect, turn off `include-all-networks` (if enabled) and IPv6 VIF; on cellular data, switch to Wi-Fi or fall back to LocalDevVPN.
 - If it says the pairing file is invalid, pair again (on iOS 27 or later, just tap “Pair on This Device”).
 </details>
 

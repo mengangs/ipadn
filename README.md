@@ -169,14 +169,14 @@ https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json
 
 手动安装时，点下载卡片上的「安装」，按所选安装方式完成操作；网页安装方式需要在系统弹窗中确认，完成前请保持 iPadn 打开。
 
-开启「下载完成后自动安装」并选择「原生安装」后，完成的任务会依次直接安装，无需再次确认；需事先完成配对并保持 LocalDevVPN 连接。下载到安装期间使用静音音频维持后台运行，锁屏和灵动岛可显示下载、处理和安装状态（标准版，需开启实时活动）。后台运行仍受 iOS 限制，不能保证被系统终止后继续；未完成的任务会在重新打开 iPadn 后恢复处理。其他安装方式仍需回到 iPadn，由安装页和系统提示完成。
+开启「下载完成后自动安装」并选择「原生安装」后，完成的任务会依次直接安装，无需再次确认；需事先完成配对并保持本机回环通道连接（LocalDevVPN，或已开启 `10.7.0.1` 回环的日常代理工具）。下载到安装期间使用静音音频维持后台运行，锁屏和灵动岛可显示下载、处理和安装状态（标准版，需开启实时活动）。后台运行仍受 iOS 限制，不能保证被系统终止后继续；未完成的任务会在重新打开 iPadn 后恢复处理。其他安装方式仍需回到 iPadn，由安装页和系统提示完成。
 
 在「账号 › 设置 › 安装设置」中可以选择安装方式：
 
 | 方式 | 适合谁 | 需要准备 |
 | --- | --- | --- |
 | **一键安装**（推荐） | 所有人 | 无需任何设置，安装时联网即可 |
-| **原生安装** | 希望 App Store 能识别、更新安装的应用，或要覆盖 App Store 已装版本 | LocalDevVPN 和一次配对，见下文 |
+| **原生安装** | 希望 App Store 能识别、更新安装的应用，或要覆盖 App Store 已装版本 | 一次配对 + LocalDevVPN（或支持 `10.7.0.1` 回环的代理工具），见下文 |
 | **本机证书** | 一键安装没有弹出安装窗口时（例如在 LiveContainer 中运行） | 在安装设置中创建证书，安装描述文件，并在「设置 › 通用 › 关于本机 › 证书信任设置」中开启信任 |
 | **代理服务** | 已在使用 Surge、Loon 等工具 | 自己的清单服务地址与代理规则 |
 
@@ -190,9 +190,75 @@ https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json
 
 一键安装、本机证书和代理服务都通过系统的网页安装通道完成。这样装的应用，App Store 不会显示为已安装，也不能更新；爱思助手等工具会显示为「共享正版」；也不能覆盖 App Store 已装的同一应用。原生安装改用电脑安装软件所用的系统安装服务，安装结果与用电脑安装相同：App Store 能识别和更新，可以直接覆盖 App Store 版本并保留数据。安装包不会离开这台设备。
 
-**1. 安装 LocalDevVPN**
+**1. 准备本机回环通道（二选一）**
 
-从 App Store 安装 [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044)。它只在本机内部转发连接，不经过外部服务器。每次原生安装前先在 LocalDevVPN 中点按连接。
+原生安装需要把本机发往 `10.7.0.1` 的连接回环到系统安装服务。按你的日常使用习惯二选一即可：
+
+- **方式 A（平时不开代理工具）**：从 App Store 安装免费的 [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044)。它只在本机内部转发连接，不经过外部服务器；每次原生安装前先点按连接。
+- **方式 B（平时常开代理工具，免切 LocalDevVPN 无感使用）**：由于 iOS 同一时间只能开启一个 VPN，如果你的代理工具支持 `10.7.0.1` 本机回环，按下方对应路径开启并重连一次后，**无需再安装或切换 LocalDevVPN**，挂着日常代理即可直接原生安装：
+
+| 代理工具 | 版本要求 | 开启方式 / 配置路径 |
+| --- | --- | --- |
+| **Shadowrocket（小火箭）** | 最新版 | `设置 › 其它 › 开启「包含路由 10.7.0.1/32」`（英文：`Settings › Other › Include Route 10.7.0.1/32`），重连即可 |
+| **Karing** | `1.2.4.862+` | `设置 › TUN › 回环地址（Loopback Address）` 填入 `10.7.0.1`，重连即可 |
+| **Loon** | `3.5.3 (Build 1007)+` | `配置 › 插件 › +` 导入 [`dev-loopback.lpx`](https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx)（或见下方自建插件），启用并重连 |
+| **Surge** | iOS `5.23.0+` | 开启增强模式（VIF），合并下方 `[General]` 与 `[IP Rewrite]` 配置（或新建 `.sgmodule` 模块）并重连 |
+| **Egern** | 新版 | 在 `工具 › 配置` 编辑 YAML 顶层加入 `vif_hairpin_addresses: [10.7.0.1]`，保存并重连 |
+| **Quantumult X（圈 X）** | 新版 | 在配置 `[general]` 下添加 `reflected_routes = 10.7.0.1/32`，保存并重连 |
+| **Stash / Clash Mi** | mihomo 内核 | Stash `设置 › 覆写` / Clash Mi `核心设置 › 覆写` 加入 `tun.loopback-address: [10.7.0.1]`，启用并重连 |
+| **sing-box** | `1.12.0+` | 在现有 `tun` 入站中添加 `"loopback_address": ["10.7.0.1"]`（建议仅保留 IPv4），重载并重连 |
+
+<details>
+<summary><b>展开查看 Loon / Surge / Egern / Quantumult X / Stash / Clash Mi / sing-box 完整配置片段</b></summary>
+
+**Loon（需作为 `.lpx` 插件启用，`3.5.3 / Build 1007+`）：**
+```ini
+#!name=本机开发服务回环
+#!loon_version=3.5.3(1007)
+
+[General]
+ipv6-vif = off
+include-tun = 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
+```
+
+**Surge（需 iOS `5.23.0+` 且开启增强模式 / VIF，旧版 `5.22.x` 不支持 `reflect`）：**
+```ini
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
+```
+
+**Egern（YAML 顶层通用配置区，若开启 IPv6 异常可关闭 `ipv6`）：**
+```yaml
+vif_hairpin_addresses:
+  - 10.7.0.1
+```
+
+**Quantumult X（`[general]` 区段）：**
+```ini
+[general]
+reflected_routes = 10.7.0.1/32
+```
+
+**Stash / Clash Mi（覆写配置）：**
+```yaml
+tun:
+  loopback-address:
+    - 10.7.0.1
+```
+
+**sing-box（`1.12.0+`，合并到现有 `type: "tun"` 入站）：**
+```json
+"loopback_address": ["10.7.0.1"]
+```
+
+</details>
 
 **2. 配对（只需一次）**
 
@@ -201,7 +267,7 @@ https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json
 
 **3. 检查连接**
 
-在 LocalDevVPN 中连接后，回到 iPadn 点「检查连接」，显示连接正常即可安装。
+保持 LocalDevVPN 或已配置 `10.7.0.1` 回环的代理工具处于连接状态，回到 iPadn 点「检查连接」，显示连接正常即可无感安装。
 
 修改锁屏密码、系统还原或在电脑上取消信任后，配对会失效，需要重新配对。配对文件相当于这台设备的连接凭据，不要分享给他人。
 
@@ -286,8 +352,8 @@ Apple 只允许下载你的账号拥有许可的应用。版本也可能已经�
 <details>
 <summary><b>原生安装提示无法连接本机安装服务？</b></summary>
 
-- 先在 LocalDevVPN 中点按连接，并保持 Wi-Fi 开启。
-- LocalDevVPN 与其他代理或 VPN 不能同时开启。Surge、Shadowrocket、Egern 等工具需要把 `10.7.0.1/32` 加入路由才可能代替 LocalDevVPN，这种用法尚未测试。
+- 请确认已连接 LocalDevVPN，**或**已按上文「[原生安装 › 准备本机回环通道](#原生安装)」在 Shadowrocket、Egern、Surge、Loon、Quantumult X、Karing、Stash / Clash Mi 或 sing-box 中开启 `10.7.0.1` 回环并重连，同时保持 Wi-Fi 开启。
+- 若使用代理工具回环后仍连不上：先检查是否开启了「包括所有网络（`include-all-networks`）」（建议关闭）或 IPv6 虚拟网卡冲突；蜂窝网络下少数工具检测失败时，请切换到 Wi-Fi 或临时改回 LocalDevVPN 排查。
 - 提示配对文件失效时，重新配对一次（iOS 27 及更新版本可直接点「在本机配对」）。
 </details>
 
