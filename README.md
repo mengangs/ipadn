@@ -26,6 +26,12 @@
 
 </div>
 
+> [!CAUTION]
+> **防仿冒安全声明：iPadn 目前没有任何独立官网！**
+> - 网站 `ipadn.cn` **并非**作者注册或运营，与本人及 iPadn 项目**没有任何关系**，属未经授权的仿冒站点。
+> - iPadn 需要登录 Apple ID 与双重验证，**切勿从 `ipadn.cn` 或任何非官方站点 / 第三方签名源下载安装包，也不要在来源不明的安装包中输入 Apple 账号、密码或验证码**，谨防安装包被篡改投毒、钓鱼窃取账号或假冒收费诈骗。
+> - **唯一官方渠道**：公开归档仓库 [github.com/mengangs/ipadn](https://github.com/mengangs/ipadn)（停留在 `v2.3.5`）、爱发电 [afdian.com/a/mengangs](https://afdian.com/a/mengangs)、官方 Telegram 公告频道 [`@ipadn_official`](https://t.me/ipadn_official) 与官方验证助手 [`@ipadn_bot`](https://t.me/ipadn_bot)（核验进赞助群）。任何非上述渠道分发的网站、安装包或收费行为均与作者无关，由此造成的风险与损失请自行承担。
+
 > [!IMPORTANT]
 > **后续版本更新与分发方式说明（v2.3.6 起）**：
 > - 本公开 GitHub 仓库（`mengangs/ipadn`）将**保留不删库，代码与公开 Release / AltStore 源均永久停留在 `v2.3.5` 归档留存**，后续不再向本公开库推送新版本代码或公开免费成品安装包。
