@@ -36,7 +36,7 @@
 > **后续版本与赞助说明**：
 > - 本公开 GitHub 仓库（`mengangs/ipadn`）保留不删库，代码、Release 与 AltStore 源均停留在 `v2.3.5` 归档留存。
 > - 从 **`v3.0.0`** 起，iPadn 改为仅提供官方编译版安装包与后续更新，**不再提供完整源代码**（`v2.6.2` 及之前版本的源码仍正常提供）。官方未签名安装包统一通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 与应用内在线更新获取：
->   - **爱发电（一次性赞助）**：在 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 完成一次性赞助后（平台页面显示为「月」，实际不需要按月续费；也欢迎多选几份多多支持，后续有新项目会优先向高赞助用户开放），把订单号私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可直接领包并受邀加入赞助群交流反馈；
+>   - **爱发电（一次性赞助）**：在 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 完成一次性赞助后（也欢迎多选几份多多支持，后续有新项目会优先向高赞助用户开放），把订单号私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可直接领包并受邀加入赞助群交流反馈；
 >   - **海外 USDT（BEP20）**：转账至下方 BEP20 地址后，将交易哈希（TxID）或截图私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 人工核验发货；
 >   - **更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（仅发文字更新与使用指南；GitHub Issues 保持只读归档）。
 
@@ -455,7 +455,7 @@ Apple 只允许下载你的账号拥有许可的应用。版本也可能已经�
 
 | 爱发电（支付宝、微信） | USDT（BNB Smart Chain / BEP20） |
 | :---: | :---: |
-| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>一次性赞助（非强制按月，仅因平台限制显示为「月」）<br>也欢迎多选月份多多支持，更有更新动力；后续新项目优先向高赞助用户开放</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT 收款二维码"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
+| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>一次性赞助（非按月缴费），也欢迎多选几份支持开发<br>后续新项目优先向高赞助用户开放</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT 收款二维码"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
 
 <sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>海外用户按官方频道说明转账对应金额后，将交易哈希（TxID）或转账截图私聊发送给 <a href="https://t.me/ipadn_bot">@ipadn_bot</a>，核对后会直接通过 Bot 发送官方编译版安装包（自 v3.0.0 起不含完整源码）。</sub>
 
@@ -468,7 +468,7 @@ Apple 只允许下载你的账号拥有许可的应用。版本也可能已经�
 ## 后续版本与官方渠道说明
 
 - **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步后续版本代码或公开安装包。
-- **获取新版（v3.0.0+ 不含完整源码）**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助（平台界面显示为「月」，非按月缴费）后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号获取官方编译版未签名 IPA、应用内在线更新及赞助群交流邀请（自 `v3.0.0` 起仅提供官方编译版，不再提供完整源代码；`v2.6.2` 及之前版本的源码仍正常提供）。海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 核验发货。
+- **获取新版（v3.0.0+ 不含完整源码）**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号获取官方编译版未签名 IPA、应用内在线更新及赞助群交流邀请（自 `v3.0.0` 起仅提供官方编译版，不再提供完整源代码；`v2.6.2` 及之前版本的源码仍正常提供）。海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 核验发货。
 - **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（发布版本更新公告与使用说明）。
 - **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
