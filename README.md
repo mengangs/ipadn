@@ -7,7 +7,7 @@
 **在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App。**
 支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。
 
-✨ **本公开仓库归档留存于 v2.3.5 · v2.3.6 起新版本请通过 [爱发电](https://afdian.com/a/mengangs) 与 [`@ipadn_bot`](https://t.me/ipadn_bot) 获取 · 公告见 [官方 Telegram 频道](https://t.me/ipadn_official)**
+✨ **本公开仓库归档留存于 v2.3.5 · 新版官方编译包请通过 [爱发电](https://afdian.com/a/mengangs) 与 [`@ipadn_bot`](https://t.me/ipadn_bot) 获取 · 公告见 [官方 Telegram 频道](https://t.me/ipadn_official)**
 
 [![最新版本](https://img.shields.io/github/v/release/mengangs/ipadn?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&logo=github&logoColor=white&labelColor=2E3136&color=3A6EA5)](https://github.com/mengangs/ipadn/releases/latest)
 [![Telegram 频道](https://img.shields.io/badge/Telegram-%40ipadn__official-2C82A9?logo=telegram&logoColor=white&labelColor=2E3136)](https://t.me/ipadn_official)
@@ -33,12 +33,12 @@
 > - **唯一官方渠道**：公开归档仓库 [github.com/mengangs/ipadn](https://github.com/mengangs/ipadn)（停留在 `v2.3.5`）、爱发电 [afdian.com/a/mengangs](https://afdian.com/a/mengangs)、官方 Telegram 公告频道 [`@ipadn_official`](https://t.me/ipadn_official) 与官方验证助手 [`@ipadn_bot`](https://t.me/ipadn_bot)（核验进赞助群）。任何非上述渠道分发的网站、安装包或收费行为均与作者无关，由此造成的风险与损失请自行承担。
 
 > [!IMPORTANT]
-> **后续版本更新与分发方式说明（v2.3.6 起）**：
-> - 本公开 GitHub 仓库（`mengangs/ipadn`）将**保留不删库，代码与公开 Release / AltStore 源均永久停留在 `v2.3.5` 归档留存**，后续不再向本公开库推送新版本代码或公开免费成品安装包。
-> - 自 **`v2.3.6`** 起，项目继续遵循 **GPL-2.0-or-later** 开源协议并持续在本地迭代。为减少未经授权的倒卖并维持长期维护，**官方编译版未签名 IPA（标准版 / 精简版）及同版本主仓库源码归档**统一通过以下方式获取：
->   - **爱发电赞助（一次性）**：前往 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 完成一次性赞助后（非强制按月缴费，仅因爱发电平台限制页面显示为「月」；也欢迎多选月份多多支持，后续新项目将优先向高赞助用户开放），复制订单号私聊 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可获取专属邀请链接进入赞助群下载新版安装包与源码归档；
->   - **海外 USDT（BEP20）赞助**：按官方频道说明转账至下方 BEP20 地址后，将交易哈希（TxID）或转账截图私聊发送给 [**`@ipadn_bot`**](https://t.me/ipadn_bot)，人工核对后会直接通过 Bot 私聊发送新版安装包与同版本主仓库源码归档；
->   - **版本更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（本频道仅发布更新公告，不上传安装包文件；GitHub Issues 保持只读历史归档）。
+> **后续版本与赞助说明**：
+> - 本公开 GitHub 仓库（`mengangs/ipadn`）保留不删库，代码、Release 与 AltStore 源均停留在 `v2.3.5` 归档留存。
+> - 从 **`v3.0.0`** 起，iPadn 改为仅提供官方编译版安装包与后续更新，**不再提供完整源代码**（`v2.6.2` 及之前版本的源码仍正常提供）。官方未签名安装包统一通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 与应用内在线更新获取：
+>   - **爱发电（一次性赞助）**：在 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 完成一次性赞助后（平台页面显示为「月」，实际不需要按月续费；也欢迎多选几份多多支持，后续有新项目会优先向高赞助用户开放），把订单号私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可直接领包并受邀加入赞助群交流反馈；
+>   - **海外 USDT（BEP20）**：转账至下方 BEP20 地址后，将交易哈希（TxID）或截图私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 人工核验发货；
+>   - **更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（仅发文字更新与使用指南；GitHub Issues 保持只读归档）。
 
 <p align="center">
   <img src="docs/images/zh/01-search.jpg" width="24%" alt="搜索应用">
@@ -446,7 +446,7 @@ Apple 只允许下载你的账号拥有许可的应用。版本也可能已经�
 
 <sub>❤️ ❤️ ❤️</sub>
 
-iPadn **免费、开源、没有广告**。<br>
+本仓库归档版本（`v2.3.5`）**免费、开源、没有广告**；`v3.0.0+` 为独立维护的官方编译版，无广告、本地离线运行。<br>
 如果它帮你省下了时间，或者你只是喜欢这个项目，欢迎请作者喝杯咖啡 ☕<br>
 你的鼓励是持续更新的动力。
 
@@ -457,7 +457,7 @@ iPadn **免费、开源、没有广告**。<br>
 | :---: | :---: |
 | [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>一次性赞助（非强制按月，仅因平台限制显示为「月」）<br>也欢迎多选月份多多支持，更有更新动力；后续新项目优先向高赞助用户开放</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT 收款二维码"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
 
-<sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>海外用户按官方频道说明转账对应金额后，将交易哈希（TxID）或转账截图私聊发送给 <a href="https://t.me/ipadn_bot">@ipadn_bot</a>，核对后会直接通过 Bot 发送新版安装包与同版本主仓库源码归档。</sub>
+<sub>转账 USDT 前请核对网络为 BEP20、地址完全一致，其他网络或币种转入可能无法找回。<br>海外用户按官方频道说明转账对应金额后，将交易哈希（TxID）或转账截图私聊发送给 <a href="https://t.me/ipadn_bot">@ipadn_bot</a>，核对后会直接通过 Bot 发送官方编译版安装包（自 v3.0.0 起不含完整源码）。</sub>
 
 ### 感谢赞助者
 
@@ -467,9 +467,9 @@ iPadn **免费、开源、没有广告**。<br>
 
 ## 后续版本与官方渠道说明
 
-- **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步 `v2.3.6+` 新版本代码或公开安装包。
-- **v2.3.6+ 获取新版与源码**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助（非按月缴费，仅因爱发电平台限制显示为「月」）后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号进入赞助群获取官方编译版未签名 IPA 及同版本主仓库源码归档；海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 提交凭证核验发货。
-- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（纯公告频道，仅发布版本更新公告；安装包下载与交流讨论均在赞助群内进行）。
+- **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步后续版本代码或公开安装包。
+- **获取新版（v3.0.0+ 不含完整源码）**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助（平台界面显示为「月」，非按月缴费）后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号获取官方编译版未签名 IPA、应用内在线更新及赞助群交流邀请（自 `v3.0.0` 起仅提供官方编译版，不再提供完整源代码；`v2.6.2` 及之前版本的源码仍正常提供）。海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 核验发货。
+- **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（发布版本更新公告与使用说明）。
 - **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
 ## 致谢
@@ -485,6 +485,6 @@ iPadn **免费、开源、没有广告**。<br>
 
 ## 许可证
 
-iPadn 以 [GPL-2.0-or-later](LICENSE) 发布：你可以自由使用、修改和再分发，分发修改版时需要同样开放源代码。
+本仓库归档的 `v2.3.5` 及之前版本以 [GPL-2.0-or-later](LICENSE) 发布。自 `v3.0.0` 起，iPadn 底层全面重写并改为独立个人使用许可，仅提供官方编译版安装包，不再提供完整源代码。
 
 <sub>iPadn 与 Apple Inc. 无关，仅限合法授权应用下载、个人技术研究及本人测试版管理。实验性 TestFlight 功能及相关网络/账号操作风险由使用者自行承担。</sub>
