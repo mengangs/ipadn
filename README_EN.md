@@ -36,7 +36,7 @@ Works with iPhone, iPad, Apple TV and Mac apps, including older versions and app
 > **Updates & Sponsorship Notice**:
 > - This public GitHub repository (`mengangs/ipadn`) remains preserved as a read-only archive at **`v2.3.5`** (including Releases and `altstore-source.json`).
 > - Starting with **`v3.0.0`**, iPadn provides official compiled builds and ongoing updates only and **no longer provides full source code** (source archives for `v2.6.2` and earlier remain available). Official unsigned IPAs are delivered via [**`@ipadn_bot`**](https://t.me/ipadn_bot) and in-app updates:
->   - **Afdian (One-Time Sponsorship)**: Make a one-time sponsorship on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) (not a monthly subscription—Afdian's UI simply labels it "/month"; extra copies to support ongoing work are welcome, with early access to future projects for top supporters), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) for instant verification, official build delivery, and a sponsor group invite;
+>   - **Afdian (One-Time Sponsorship)**: Make a one-time sponsorship on [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) (extra copies to support ongoing work are welcome, with early access to future projects for top supporters), then DM your order ID to [**`@ipadn_bot`**](https://t.me/ipadn_bot) for instant verification, official build delivery, and a sponsor group invite;
 >   - **Overseas USDT (BEP20)**: Transfer to the BEP20 address below and DM your TxID or screenshot to [**`@ipadn_bot`**](https://t.me/ipadn_bot) for manual review and DM delivery;
 >   - **Release Announcements**: Follow our [Official Telegram Channel (`@ipadn_official`)](https://t.me/ipadn_official) (announcements and guides only; GitHub Issues stay read-only).
 
@@ -455,7 +455,7 @@ Your support keeps the updates coming.
 
 | Afdian (Alipay, WeChat Pay) | USDT (BNB Smart Chain / BEP20) |
 | :---: | :---: |
-| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>One-time sponsorship (not required monthly; UI shows "/month")<br>Selecting multiple months for extra support keeps updates going strong — future new projects open first to top sponsors</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT QR code"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
+| [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br><sub>One-time sponsorship (extra copies to support development are always welcome)<br>Early access to future projects for top supporters</sub> | <img src="docs/images/usdt-bep20.png" width="180" alt="USDT QR code"><br><code>0x5f0cff7587b9fc305f9fa626135789bd5100818e</code> |
 
 <sub>Before sending USDT, check that the network is BEP20 and the address matches exactly; funds sent on another network or in another token may be lost.<br>After transferring the amount listed in our official channel, DM your TxID or transfer screenshot to <a href="https://t.me/ipadn_bot">@ipadn_bot</a> for manual verification and direct DM delivery of official unsigned IPAs (starting from v3.0.0, full source code is no longer included).</sub>
 
@@ -468,7 +468,7 @@ Your support keeps the updates coming.
 ## Updates & Official Channels
 
 - **Public Repo Archive (`v2.3.5`)**: This public GitHub repository (including Releases and `altstore-source.json`) stays preserved at **`v2.3.5`** and will not receive new code commits or public IPA builds.
-- **Getting Official Builds (`v3.0.0+` does not include full source code)**: Make a one-time sponsorship on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) (not a monthly subscription—platform UI only displays "/month") and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to receive official unsigned IPAs, in-app online updates, and an invite to the sponsor group (starting with `v3.0.0`, full source code is no longer provided; source for `v2.6.2` and earlier remains available). Overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot.
+- **Getting Official Builds (`v3.0.0+` does not include full source code)**: Make a one-time sponsorship on [**Afdian (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) and verify your order ID with [**`@ipadn_bot`**](https://t.me/ipadn_bot) to receive official unsigned IPAs, in-app online updates, and an invite to the sponsor group (starting with `v3.0.0`, full source code is no longer provided; source for `v2.6.2` and earlier remains available). Overseas users may transfer USDT (BEP20) to the address above and DM `@ipadn_bot` with their TxID or screenshot.
 - **Official Telegram Channel**: 👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (release announcements and guides).
 - **GitHub Issues Read-Only Archive**: Historical issues (#1–#106) stay preserved as a read-only archive; to build the archived `v2.3.5` release from source, see [BUILDING.md](iPadn-iOS/BUILDING.md).
 
