@@ -646,11 +646,12 @@
     <clipPath id="av613"><circle cx="518.0" cy="8584.0" r="26"/></clipPath>
     <clipPath id="av614"><circle cx="626.0" cy="8584.0" r="26"/></clipPath>
     <clipPath id="av615"><circle cx="734.0" cy="8584.0" r="26"/></clipPath>
-    <clipPath id="av616"><circle cx="194.0" cy="8682.0" r="26"/></clipPath>
-    <clipPath id="av617"><circle cx="302.0" cy="8682.0" r="26"/></clipPath>
-    <clipPath id="av618"><circle cx="410.0" cy="8682.0" r="26"/></clipPath>
-    <clipPath id="av619"><circle cx="518.0" cy="8682.0" r="26"/></clipPath>
-    <clipPath id="av620"><circle cx="626.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av616"><circle cx="140.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av617"><circle cx="248.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av618"><circle cx="356.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av619"><circle cx="464.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av620"><circle cx="572.0" cy="8682.0" r="26"/></clipPath>
+    <clipPath id="av621"><circle cx="680.0" cy="8682.0" r="26"/></clipPath>
   </defs>
   <rect x="4" y="4" width="812" height="8760" rx="18" class="card"/>
   <g>
@@ -4966,38 +4967,45 @@
     <text x="734.0" y="8630.0" text-anchor="middle" class="lbl">用户_e**c</text>
   </g>
   <g>
-    <circle cx="194.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
-    <circle cx="194.0" cy="8682.0" r="26" fill="url(#fb4)"/>
-    <text x="194.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
-    <circle cx="194.0" cy="8682.0" r="28.5" class="ring"/>
-    <text x="194.0" y="8728.0" text-anchor="middle" class="lbl">用户_4**c</text>
+    <circle cx="140.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="140.0" cy="8682.0" r="26" fill="url(#fb4)"/>
+    <text x="140.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
+    <circle cx="140.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="140.0" y="8728.0" text-anchor="middle" class="lbl">用户_4**c</text>
   </g>
   <g>
-    <circle cx="302.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
-    <circle cx="302.0" cy="8682.0" r="26" fill="url(#fb5)"/>
-    <text x="302.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">疯</text>
-    <circle cx="302.0" cy="8682.0" r="28.5" class="ring"/>
-    <text x="302.0" y="8728.0" text-anchor="middle" class="lbl">疯*子</text>
+    <circle cx="248.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="248.0" cy="8682.0" r="26" fill="url(#fb5)"/>
+    <text x="248.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">疯</text>
+    <circle cx="248.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="248.0" y="8728.0" text-anchor="middle" class="lbl">疯*子</text>
   </g>
   <g>
-    <circle cx="410.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
-    <circle cx="410.0" cy="8682.0" r="26" fill="url(#fb0)"/>
-    <text x="410.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
-    <circle cx="410.0" cy="8682.0" r="28.5" class="ring"/>
-    <text x="410.0" y="8728.0" text-anchor="middle" class="lbl">用户_5**6</text>
+    <circle cx="356.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="356.0" cy="8682.0" r="26" fill="url(#fb0)"/>
+    <text x="356.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
+    <circle cx="356.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="356.0" y="8728.0" text-anchor="middle" class="lbl">用户_5**6</text>
   </g>
   <g>
-    <circle cx="518.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
-    <circle cx="518.0" cy="8682.0" r="26" fill="url(#fb1)"/>
-    <text x="518.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
-    <circle cx="518.0" cy="8682.0" r="28.5" class="ring"/>
-    <text x="518.0" y="8728.0" text-anchor="middle" class="lbl">用户_f**d</text>
+    <circle cx="464.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="464.0" cy="8682.0" r="26" fill="url(#fb1)"/>
+    <text x="464.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
+    <circle cx="464.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="464.0" y="8728.0" text-anchor="middle" class="lbl">用户_f**d</text>
   </g>
   <g>
-    <circle cx="626.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
-    <circle cx="626.0" cy="8682.0" r="26" fill="url(#fb2)"/>
-    <text x="626.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
-    <circle cx="626.0" cy="8682.0" r="28.5" class="ring"/>
-    <text x="626.0" y="8728.0" text-anchor="middle" class="lbl">用户_U**r</text>
+    <circle cx="572.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="572.0" cy="8682.0" r="26" fill="url(#fb2)"/>
+    <text x="572.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
+    <circle cx="572.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="572.0" y="8728.0" text-anchor="middle" class="lbl">用户_U**r</text>
+  </g>
+  <g>
+    <circle cx="680.0" cy="8682.0" r="28.5" class="halo" filter="url(#avShadow)"/>
+    <circle cx="680.0" cy="8682.0" r="26" fill="url(#fb3)"/>
+    <text x="680.0" y="8689.0" text-anchor="middle" fill="#ffffff" class="ini">爱</text>
+    <circle cx="680.0" cy="8682.0" r="28.5" class="ring"/>
+    <text x="680.0" y="8728.0" text-anchor="middle" class="lbl">用户_8**6</text>
   </g>
 </svg>
